@@ -1,0 +1,42 @@
+[
+  {
+    "name": "John Doe",
+    "email": "john@example.com",
+    "phone": "+212612345678",
+    "organization": "Acme Corp",
+    "eventDetails": "This is a test event",
+    "date": "2026-02-25T02:55:53.431Z"
+  },
+  {
+    "name": "Test User",
+    "email": "test@example.com",
+    "phone": "+1234567890",
+    "organization": "Test Org",
+    "eventDetails": "Test event",
+    "date": "2026-02-25T02:56:07.644Z"
+  },
+  {
+    "name": "Test User",
+    "email": "test@example.com",
+    "phone": "+1234567890",
+    "organization": "Test Org",
+    "eventDetails": "Test event details",
+    "date": "2026-02-25T02:58:03.952Z"
+  },
+  {
+    "name": "Form Test",
+    "email": "form@test.com",
+    "phone": "+1234567890",
+    "organization": "Test Company",
+    "eventDetails": "This is a test form submission",
+    "date": "2026-02-25T02:58:37.019Z"
+  },
+  {
+    "name": "John Doe",
+    "email": "john@example.com",
+    "phone": "+212612345678",
+    "organization": "ACME Inc",
+    "eventDetails": "Wedding photography event",
+    "date": "2026-02-25T02:58:52.583Z"
+  }
+]

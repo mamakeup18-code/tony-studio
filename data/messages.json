@@ -1,0 +1,14 @@
+[
+  {
+    "email": "test@example.com",
+    "subject": "test",
+    "message": "Hello World",
+    "date": "2026-02-25T02:50:41.508Z"
+  },
+  {
+    "email": "test@example.com",
+    "subject": "Demande de renseignement",
+    "message": "Hello",
+    "date": "2026-02-25T02:50:45.074Z"
+  }
+]
